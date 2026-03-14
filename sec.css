@@ -70,7 +70,7 @@
 .ctaButton {
 
     gap: 10px;
-    
+    }
 
 .journeyBar {
     border-radius: 15px;
@@ -85,12 +85,11 @@
 
 }
 
-.secureSpot {
+.secureSpot{
     border-radius: 15px;
     font-size: large;
     padding: 20px;
     border: 2px dotted #008b8b;
     color: #00d4ff;
     background-color: white;
-
 }
